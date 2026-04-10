@@ -1,0 +1,43 @@
+version: "3.1"
+
+stories:
+
+- story: greet
+  steps:
+  - intent: greet
+  - action: utter_greet
+
+- story: overview
+  steps:
+  - intent: ask_overview
+  - action: action_overview
+
+- story: best channel
+  steps:
+  - intent: ask_best_channel
+  - action: action_best_channel
+
+- story: ROI
+  steps:
+  - intent: ask_roi
+  - action: action_roi
+
+- story: CTR
+  steps:
+  - intent: ask_ctr
+  - action: action_ctr
+
+- story: CPC
+  steps:
+  - intent: ask_cpc
+  - action: action_cpc
+
+- story: top campaign
+  steps:
+  - intent: ask_top_campaign
+  - action: action_top_campaign
+
+- story: region performance
+  steps:
+  - intent: ask_region_performance
+  - action: action_region_performance

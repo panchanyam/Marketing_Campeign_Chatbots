@@ -1,0 +1,36 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - bot_challenge
+  - ask_overview
+  - ask_best_channel
+  - ask_roi
+  - ask_ctr
+  - ask_cpc
+  - ask_top_campaign
+  - ask_region_performance
+
+responses:
+
+  utter_greet:
+    - text: "Hello! I am your Marketing Analytics Assistant."
+
+  utter_goodbye:
+    - text: "Goodbye! Happy analyzing campaigns."
+
+  utter_iamabot:
+    - text: "I am a marketing analytics chatbot."
+
+  utter_default:
+    - text: "Sorry, I didn’t understand. Try asking about ROI, CTR, CPC, or best channel."
+
+actions:
+  - action_overview
+  - action_best_channel
+  - action_roi
+  - action_ctr
+  - action_cpc
+  - action_top_campaign
+  - action_region_performance

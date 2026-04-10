@@ -1,0 +1,65 @@
+version: "3.1"
+
+nlu:
+
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you
+
+- intent: bot_challenge
+  examples: |
+    - are you a bot
+    - am I talking to a human
+
+- intent: ask_overview
+  examples: |
+    - show campaign performance
+    - marketing performance
+    - campaign overview
+    - overall report
+
+- intent: ask_best_channel
+  examples: |
+    - which channel performs best
+    - best marketing channel
+    - top channel
+    - best platform
+
+- intent: ask_roi
+  examples: |
+    - ROI
+    - return on investment
+    - what is ROI
+    - roi analysis
+
+- intent: ask_ctr
+  examples: |
+    - CTR
+    - click through rate
+    - ctr report
+
+- intent: ask_cpc
+  examples: |
+    - CPC
+    - cost per click
+    - cpc analysis
+
+- intent: ask_top_campaign
+  examples: |
+    - top campaign
+    - best campaign
+    - highest revenue campaign
+
+- intent: ask_region_performance
+  examples: |
+    - region performance
+    - which region performs best
+    - india vs us performance
